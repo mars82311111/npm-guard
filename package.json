@@ -1,0 +1,13 @@
+{
+  "name": "npm-guard",
+  "version": "1.0.0",
+  "description": "Scan your npm dependencies for malicious packages in seconds",
+  "main": "index.js",
+  "bin": { "npm-guard": "./cli.js" },
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "keywords": ["security", "npm", "malware", "vulnerability", "cli"],
+  "author": "Mars AI",
+  "license": "MIT"
+}
